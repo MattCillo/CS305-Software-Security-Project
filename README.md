@@ -1,6 +1,7 @@
 # CS305-Software-Security
 
 CS 305 Portfolio: Artemis Financial Security Assessment
+
 Client Summary and Requirements
 The client for this project was Artemis Financial, a consulting company that creates individualized financial plans for savings, retirement, and investments. The company wanted to modernize their software operations to ensure the highest level of security for their clients. specifically, they needed to address vulnerabilities in their web application by adding a file verification step (checksums) to ensure data integrity and securing external communications using the HTTPS protocol to protect data in transit.
 
